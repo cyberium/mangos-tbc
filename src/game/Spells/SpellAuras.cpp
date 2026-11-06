@@ -8793,7 +8793,8 @@ uint32 Aura::CalculateAuraEffectValue(Unit* caster, Unit* /*target*/, SpellEntry
             float DoneActualBenefit = 0.0f;
             if (spellProto->effectBonusCoefficient[effIdx] > 0)
             {
-                DoneActualBenefit = caster->SpellBaseHealingBonusDone(GetSpellSchoolMask(spellProto)) * spellProto->effectBonusCoefficient[effIdx];
+                int32 benefit = spellProto->HasAttribute(SPELL_ATTR_SS_ABSORB_HEALING_BONUS) ? caster->SpellBaseHealingBonusDone(GetSpellSchoolMask(spellProto)) : caster->SpellBaseDamageBonusDone(GetSpellSchoolMask(spellProto));
+                DoneActualBenefit = benefit * spellProto->effectBonusCoefficient[effIdx];
                 DoneActualBenefit *= caster->CalculateLevelPenalty(spellProto);
 
                 value += (int32)DoneActualBenefit;

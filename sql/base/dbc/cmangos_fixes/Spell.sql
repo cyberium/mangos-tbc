@@ -3435,6 +3435,7 @@ UPDATE spell_template SET EffectBonusCoefficient1=0.3 WHERE Id IN(6229,11739,117
 UPDATE spell_template SET EffectBonusCoefficient1=1.8 WHERE Id IN(31117); -- Unstable Affliction Dispell
 UPDATE spell_template SET EffectBonusCoefficient1=0.1 WHERE Id IN(8026,8028,8029,10445,16343,16344,25488); -- Flametongue Weapon Proc
 UPDATE spell_template SET EffectBonusCoefficient1=0.3 WHERE Id IN(17,592,600,3747,6065,6066,10898,10899,10900,10901,25217,25218); -- Power Word: Shield
+UPDATE spell_template SET AttributesServerside=AttributesServerside|0x00000010 WHERE Id IN(17,592,600,3747,6065,6066,10898,10899,10900,10901,25217,25218); -- Power Word: Shield - SPELL_ATTR_SS_ABSORB_HEALING_BONUS
 
 UPDATE spell_template SET EffectBonusCoefficient1=0.33 WHERE Id IN(7001,27873,27874,28276); -- Lightwell Renew
 UPDATE spell_template SET EffectBonusCoefficientFromAP1=0.02 WHERE Id IN(1978,13549,13550,13551,13552,13553,13554,13555,25295,27016); -- Serpent Sting

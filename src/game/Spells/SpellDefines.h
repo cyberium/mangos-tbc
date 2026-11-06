@@ -269,6 +269,7 @@ enum SpellAttributesServerside
     SPELL_ATTR_SS_AOE_CAP                      = 0x00000002,
     SPELL_ATTR_SS_IGNORE_EVADE                 = 0x00000004,
     SPELL_ATTR_SS_FACING_BACK                  = 0x00000008,
+    SPELL_ATTR_SS_ABSORB_HEALING_BONUS         = 0x00000010, // absorb aura gains the healing bonus of the caster instead of the spell damage bonus of its school
 };
 
 enum SpellCastResult : uint32
