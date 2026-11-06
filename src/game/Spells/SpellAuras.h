@@ -580,6 +580,7 @@ class Aura
         time_t m_applyTime;
 
         int32 m_currentBasePoints;                          // cache SpellEntry::CalculateSimpleValue and use for set custom base points
+        int32 m_unmoddedAmount;                             // aura value before CalculateAuraEffectValue and the aura script, reused by AreaAura::Update
         int32 m_periodicTimer;                              // Timer for periodic auras
         uint32 m_periodicTick;                              // Tick count pass (including current if use in tick code) from aura apply, used for some tick count dependent aura effects
 
